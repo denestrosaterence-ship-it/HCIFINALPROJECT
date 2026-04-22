@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: rgb(65, 76, 92);
+    color: white;
+    padding-bottom: 70px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid cyan;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: lightgray;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: cyan;
+    text-shadow: 0 0 8px cyan;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.hero img {
+    width: 60%;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px darkblue;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: navy;
+    box-shadow: 0 0 15px cyan;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: darkslateblue;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px black;
+    text-align: center;
+    transition: transform 0.4s, box-shadow 0.4s;
+    border: 1px solid cyan;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 25px cyan;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.price {
+    font-weight: bold;
+    color: cyan;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-top: 2px solid cyan;
+}
